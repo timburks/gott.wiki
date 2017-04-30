@@ -1,3 +1,8 @@
+## project status
+
+gott is a work-in-progress. 
+Please don't rely on it or use it as a reference of any kind.
+
 ## to-do
 
 ### command multipliers
