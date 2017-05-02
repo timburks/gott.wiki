@@ -21,3 +21,7 @@ Please don't rely on it or use it as a reference of any kind.
 - gofmt
 - goimports
 - strip trailing spaces 
+
+### unit tests
+
+Save arrays of `termbox.Event` in gobs and replay them to produce expected outputs.
