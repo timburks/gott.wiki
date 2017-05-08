@@ -8,10 +8,8 @@ Please don't rely on it or use it as a reference of any kind.
 ### command multipliers
 
 ### missing vi commands
-    yy - copy
-    J - join lines
-    . repeat last command
-    u undo
+    s - substitute
+    cw - change word
 
 ### shell command execution
 
