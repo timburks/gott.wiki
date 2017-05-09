@@ -20,6 +20,13 @@ Please don't rely on it or use it as a reference of any kind.
 - goimports
 - strip trailing spaces 
 
+### modes
+- Go
+- Markdown
+- Nu
+- Swift
+- Dart
+
 ### unit tests
 
 Save arrays of `termbox.Event` in gobs and replay them to produce expected outputs.
