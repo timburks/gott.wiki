@@ -13,6 +13,10 @@ Generally these work but are supported on an operation-by-operation basis.
     s - substitute
     cw - change word
 
+### tab support
+
+Currently all tabs are replaced with spaces. So don't try to edit Makefiles.
+
 ### shell command execution
 
     :!shell command 
