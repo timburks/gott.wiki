@@ -9,9 +9,12 @@ Please don't rely on it or use it as a reference of any kind.
 
 Generally these work but are supported on an operation-by-operation basis.
 
+### syntax coloring
+
+There's a basic Go syntax coloring but it would be interesting to try parsing and highlighting based on the AST.
+
 ### missing vi commands
     s - substitute
-    cw - change word
 
 ### tab support
 
